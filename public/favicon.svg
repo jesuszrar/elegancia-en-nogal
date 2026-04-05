@@ -1,0 +1,19 @@
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="100" height="100" fill="#f5f1e8"/>
+  
+  <!-- Nogal tree stylized - trunk -->
+  <rect x="45" y="60" width="10" height="30" fill="#6b4423" rx="2"/>
+  
+  <!-- Branches/Foliage - organic nogal shape -->
+  <circle cx="50" cy="45" r="22" fill="#8b6f47" opacity="0.9"/>
+  <circle cx="35" cy="50" r="16" fill="#a0845a" opacity="0.85"/>
+  <circle cx="65" cy="50" r="16" fill="#a0845a" opacity="0.85"/>
+  <circle cx="45" cy="30" r="14" fill="#9d7e52" opacity="0.9"/>
+  <circle cx="55" cy="30" r="14" fill="#9d7e52" opacity="0.9"/>
+  
+  <!-- Leaf detail dots for texture -->
+  <ellipse cx="35" cy="40" rx="4" ry="5" fill="#6b4423" opacity="0.4"/>
+  <ellipse cx="65" cy="40" rx="4" ry="5" fill="#6b4423" opacity="0.4"/>
+  <ellipse cx="50" cy="25" rx="3" ry="4" fill="#6b4423" opacity="0.3"/>
+</svg>
